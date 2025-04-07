@@ -3,6 +3,9 @@ In order to generate a new version of the Unipept suffix array (based on a new v
 The `update_uniprot.sh` script has two modes that can either be used to generate the suffix array and all associated files from scratch (`update` mode), or to clone all files from another server that has generated a new suffix array before (`clone` mode).
 Depending on the selected mode, the script requires another set of parameters to be passed.
 
+> [!IMPORTANT]
+> Remember to start this script in a `screen` session, since it can take quite some time before finishing!
+
 # Usage
 ```sh
 Usage: ./update_uniprot.sh <mode> [OPTIONS]
